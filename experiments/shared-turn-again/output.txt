@@ -98,3 +98,11 @@ weights fitted here: 0.981, -0.163
 280 scored hours within 5 km on 18 dates from 2013-07-15 to 2013-08-08; longest break 8 days, after 2013-07-28
   month 7: +0.72, p 0.0001, 233 hours
   month 8: +0.68, p 0.0001, 47 hours
+
+$ current.py FILE.csv   (after the score)
+news 0.29 m/s on each axis, common part 0.25 m/s
+agreement a common current alone would make, by its unforeseen change from hour to hour on each axis: 0.05 m/s: +0.03, 0.10 m/s: +0.12, 0.15 m/s: +0.26, 0.20 m/s: +0.47
+  the smaller of the two changes 0.0 to 0.2 m/s: 58% within 45 degrees (by luck 25%), 64 hours, p 0.0001
+  the smaller of the two changes 0.2 to 0.4 m/s: 76% within 45 degrees (by luck 25%), 167 hours, p 0.0001
+  the smaller of the two changes 0.4 to 9.0 m/s: 90% within 45 degrees (by luck 25%), 49 hours, p 0.0001
+fitted tide 0.04 m/s on each axis; agreement without it +0.70, p 0.0001

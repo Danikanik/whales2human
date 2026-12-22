@@ -39753,7 +39753,8 @@ P="$D/env/bin/python"; E=experiments/shared-turn-again
 "$P" $E/again.py "$D/GOC/gps.csv" --plan
 "$P" $E/again.py "$D/GOM/gps.csv"
 "$P" $E/pair.py "$D/GOM/gps.csv"
+"$P" $E/current.py "$D/GOM/gps.csv"
 "$P" $E/recount.py "$D/GOM/gps.csv"
 ```
 
-Each takes seconds. Expect +0.710, p .0001, `too few to tell`. `pair.py` was written after the score.
+Each takes seconds. Expect +0.710, p .0001, `too few to tell`. `pair.py` and `current.py` were written after the score.
