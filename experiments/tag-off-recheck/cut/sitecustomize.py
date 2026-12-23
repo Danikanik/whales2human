@@ -45,14 +45,14 @@ else:
         names = None if variable_names is None else sorted({variable_names} if isinstance(variable_names, str) else {*variable_names, "fs"})
         m = real(path, *a, variable_names=names, **k)
         if mend and "p" in m:
-            m["p"] = mended(m["p"], float(m["fs"].ravel()[0]), FAULTS[tag[0]])
+            m["p"] = mended(np.asarray(m["p"]), float(np.ravel(m["fs"])[0]), FAULTS[tag[0]])
             print(f"[mended {tag[0]}: {len(FAULTS[tag[0]])} faults]", file=sys.stderr)
         if not cut:
             return m
-        whole = max(max(v.shape) for v in m.values() if hasattr(v, "shape") and v.ndim)
-        n = int(OFF[tag[0]] * float(m["fs"].ravel()[0]))
+        whole = max(max(v.shape) for v in m.values() if hasattr(v, "shape") and np.ndim(v))
+        n = int(OFF[tag[0]] * float(np.ravel(m["fs"])[0]))
         for x, v in m.items():
-            if hasattr(v, "shape") and v.ndim and max(v.shape) == whole:
+            if hasattr(v, "shape") and np.ndim(v) and max(v.shape) == whole:
                 m[x] = v[:n] if v.shape[0] == whole else v[:, :n]
         print(f"[cut {tag[0]}: {whole} to {n} samples]", file=sys.stderr)
         return m
