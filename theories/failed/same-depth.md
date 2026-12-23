@@ -3,7 +3,7 @@
 **Not shown.** When two companions were under water at the same time, their hunting depths were only 3% nearer to each other than to the companion's dive just before or after (35 cases, seven pairs of tags, one-sided p = .16).
 Over the whole day they seemed to agree: 23% apart in the same dive, 31% against any other dive of the day (p = .003, after the score).
 
-*Corrected 2026-12-24 in [#PR](PRURL).* **With the records corrected nothing is left of either.** In the same dive the depths are 1.4% *farther* apart (31 cases, p = .78). Over the day it is 23% against 25% (p = .065). See [With corrected records](#with-corrected-records). The verdict "not shown" stays.
+*Corrected 2026-12-24 in [#2407](https://github.com/DenisSergeevitch/whales2human/pull/2407).* **With the records corrected nothing is left of either.** In the same dive the depths are 1.4% *farther* apart (31 cases, p = .78). Over the day it is 23% against 25% (p = .065). See [With corrected records](#with-corrected-records). The verdict "not shown" stays.
 
 So the shared depth of [T-1401](../current/shared-layer.md) can come from a common, slowly moving layer of food. We have no sign that a whale takes its depth from its companion dive by dive. **An effect stays possible:** if one whale closed a quarter of the distance, we would find it in only 21% of tries, half of the distance in 60% (28 and 89% as first published).
 

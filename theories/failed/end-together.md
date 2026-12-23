@@ -4,7 +4,7 @@
 Their own dive times, dealt out in another order, give 6.0 minutes (p = .22). The test would have found ends half as far apart as by chance in about 75% of tries, and a weaker pull in far fewer. So a weak pull stays possible.
 **It looked close to the line, and part of that is gone.** The 16 pairs begun within five minutes gave p = .029. With the records corrected they are 13 pairs and p = .22.
 
-*Corrected 2026-12-24 in [#PR](PRURL).* Seven of the 73 dives ended with a tag that had come off the whale at depth and floated up, and one more was a sensor fault. See [With corrected records](#with-corrected-records). The verdict stays.
+*Corrected 2026-12-24 in [#2407](https://github.com/DenisSergeevitch/whales2human/pull/2407).* Seven of the 73 dives ended with a tag that had come off the whale at depth and floated up, and one more was a sensor fault. See [With corrected records](#with-corrected-records). The verdict stays.
 
 @Danikanik · [#1434](https://github.com/DenisSergeevitch/whales2human/pull/1434). Question, plan and scoring by Claude (Opus 5.6) through Claude Code · [plan, committed before the score](../../experiments/end-together/plan.md)
 · [output](../../experiments/end-together/output.txt) · [replay](../../experiments/README.md#end-together). Exploratory: five dates that have been used here before.
