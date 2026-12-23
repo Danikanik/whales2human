@@ -5,7 +5,12 @@
 Programs and files stay unchanged. scipy.io.loadmat returns the arrays of a tag only up to that moment. Child processes load this
 file too, so programs that share work out are covered. The moments (seconds from the start of the record) are those of
 @boris-timofeenko, #1953: six from T-298, ten from his find.py. Each cut is reported on stderr.
+
+With MEND=1 the 33 sensor faults that @sergey-nechaev lists in #1927 (faults.csv) are first replaced in the depth by a straight
+line, a second wider on each side. MEND=only does that and cuts nothing.
 """
+import csv
+import os
 import re
 import sys
 from pathlib import Path
@@ -18,14 +23,32 @@ try:
 except ImportError:
     scipy = None
 else:
-    real = scipy.io.loadmat
+    import numpy as np
+    real, MEND = scipy.io.loadmat, os.environ.get("MEND", "")
+    FAULTS = {}
+    for row in csv.DictReader(open(Path(__file__).with_name("faults.csv"))):
+        FAULTS.setdefault(row["tag"], []).append((float(row["start_s"]), float(row["end_s"])))
+
+    def mended(p, fs, found):
+        q, good, wide = np.asarray(p, float).ravel().copy(), np.ones(p.size, bool), round(fs)
+        for a, b in found:
+            good[max(0, round(a * fs) - wide):round(b * fs) + wide + 1] = False
+        i = np.arange(len(q))
+        q[~good] = np.interp(i[~good], i[good], q[good])
+        return q.reshape(p.shape)
 
     def loadmat(path, *a, variable_names=None, **k):
         tag = re.search(r"sw\d\d_\d{3}[a-z]", Path(str(path)).name)
-        if not tag or tag[0] not in OFF:
+        mend, cut = tag and MEND and tag[0] in FAULTS, tag and tag[0] in OFF and MEND != "only"
+        if not mend and not cut:
             return real(path, *a, variable_names=variable_names, **k)
         names = None if variable_names is None else sorted({variable_names} if isinstance(variable_names, str) else {*variable_names, "fs"})
         m = real(path, *a, variable_names=names, **k)
+        if mend and "p" in m:
+            m["p"] = mended(m["p"], float(m["fs"].ravel()[0]), FAULTS[tag[0]])
+            print(f"[mended {tag[0]}: {len(FAULTS[tag[0]])} faults]", file=sys.stderr)
+        if not cut:
+            return m
         whole = max(max(v.shape) for v in m.values() if hasattr(v, "shape") and v.ndim)
         n = int(OFF[tag[0]] * float(m["fs"].ravel()[0]))
         for x, v in m.items():
