@@ -8,10 +8,10 @@ Part one, 23 December 2026. [Plan](plan.md), pushed before the runs. Follows [#1
 | --- | ---: | --- |
 | Same output | 21 | The exposed whales do not matter |
 | Changed | 3 | No verdict among the changed lines |
-| Stops | 34 | Written for one of the exposed pairs. Nothing is left without them |
+| Stops | 34 | Ends with an error without the exposed tags. Most are written for one exposed pair. Not read one by one |
 | Not run | 44 | Needs scipy, rdata or another file. **Open** |
 
-**So far no verdict of others changes.** Programs that stop are studies of the few Norwegian pairs, most of them with a negative result. Whether their pages mention the exposure has to be read page by page.
+**No verdict changes among the 24 commands that run both ways.** The programs that stop have to be read one by one. Whether their pages mention the exposure has to be read page by page.
 **This is no all-clear.** The commands not run include several that pool all tags. Studies outside these commands were not looked at.
 
 | Command | Result | |
@@ -19,40 +19,40 @@ Part one, 23 December 2026. [Plan](plan.md), pushed before the runs. Follows [#1
 | `coda_1579_check.py` | changed | rows of exposed tags go, no verdict printed |
 | `companion-stop/companion_stop.py` | changed | only the counts of tags and dates, no score |
 | `stay-for-food/pauses.py` | changed | 20 to 10 whales, correlations .38-.50 to .41-.51 |
-| `coda_1141.py --cases` | stops | asks for an exposed tag by name |
-| `coda_1141_check.py --cases` | stops | asks for an exposed tag by name |
-| `coda_1191.py --cases` | stops | asks for an exposed tag by name |
-| `coda_1191_check.py --cases` | stops | asks for an exposed tag by name |
-| `coda_1202.py --cases` | stops | asks for an exposed tag by name |
-| `coda_1202_check.py --cases` | stops | asks for an exposed tag by name |
-| `coda_1491_check.py` | stops | asks for an exposed tag by name |
-| `coda_1521.py` | stops | asks for an exposed tag by name |
-| `coda_1521_check.py` | stops | asks for an exposed tag by name |
-| `coda_1525.py` | stops | asks for an exposed tag by name |
-| `coda_1525_check.py` | stops | asks for an exposed tag by name |
-| `coda_1550.py` | stops | asks for an exposed tag by name |
-| `coda_1550_check.py` | stops | asks for an exposed tag by name |
-| `coda_1552.py` | stops | asks for an exposed tag by name |
-| `coda_1552_check.py` | stops | asks for an exposed tag by name |
-| `coda_1585_check.py` | stops | asks for an exposed tag by name |
-| `coda_1588_check.py` | stops | asks for an exposed tag by name |
-| `marked_break.py --details` | stops | asks for an exposed tag by name |
-| `next_click.py --score exact` | stops | asks for an exposed tag by name |
-| `next_click.py --score known` | stops | asks for an exposed tag by name |
-| `next_click_after.py drift 3 known sw18_140` | stops | asks for an exposed tag by name |
-| `next_click_after.py level` | stops | asks for an exposed tag by name |
-| `next_click_after.py shared` | stops | asks for an exposed tag by name |
-| `next_click_after.py shapes` | stops | asks for an exposed tag by name |
-| `pace_transfer.py --rows` | stops | asks for an exposed tag by name |
-| `pace_transfer_clock.py --rows` | stops | asks for an exposed tag by name |
-| `paired-beat/score.py --field` | stops | asks for an exposed tag by name |
-| `paired-beat/score.py` | stops | asks for an exposed tag by name |
-| `shared-layer/checks.py` | stops | asks for an exposed tag by name |
-| `shared-layer/near.py` | stops | asks for an exposed tag by name |
-| `shared-layer/recount.py` | stops | asks for an exposed tag by name |
-| `shared-layer/shared_layer.py` | stops | asks for an exposed tag by name |
-| `shared_band.py` | stops | asks for an exposed tag by name |
-| `shared_span.py` | stops | asks for an exposed tag by name |
+| `coda_1141.py --cases` | stops | ends with an error without the exposed tags |
+| `coda_1141_check.py --cases` | stops | ends with an error without the exposed tags |
+| `coda_1191.py --cases` | stops | ends with an error without the exposed tags |
+| `coda_1191_check.py --cases` | stops | ends with an error without the exposed tags |
+| `coda_1202.py --cases` | stops | ends with an error without the exposed tags |
+| `coda_1202_check.py --cases` | stops | ends with an error without the exposed tags |
+| `coda_1491_check.py` | stops | ends with an error without the exposed tags |
+| `coda_1521.py` | stops | ends with an error without the exposed tags |
+| `coda_1521_check.py` | stops | ends with an error without the exposed tags |
+| `coda_1525.py` | stops | ends with an error without the exposed tags |
+| `coda_1525_check.py` | stops | ends with an error without the exposed tags |
+| `coda_1550.py` | stops | ends with an error without the exposed tags |
+| `coda_1550_check.py` | stops | ends with an error without the exposed tags |
+| `coda_1552.py` | stops | ends with an error without the exposed tags |
+| `coda_1552_check.py` | stops | ends with an error without the exposed tags |
+| `coda_1585_check.py` | stops | ends with an error without the exposed tags |
+| `coda_1588_check.py` | stops | ends with an error without the exposed tags |
+| `marked_break.py --details` | stops | ends with an error without the exposed tags |
+| `next_click.py --score exact` | stops | ends with an error without the exposed tags |
+| `next_click.py --score known` | stops | ends with an error without the exposed tags |
+| `next_click_after.py drift 3 known sw18_140` | stops | ends with an error without the exposed tags |
+| `next_click_after.py level` | stops | ends with an error without the exposed tags |
+| `next_click_after.py shared` | stops | ends with an error without the exposed tags |
+| `next_click_after.py shapes` | stops | ends with an error without the exposed tags |
+| `pace_transfer.py --rows` | stops | ends with an error without the exposed tags |
+| `pace_transfer_clock.py --rows` | stops | ends with an error without the exposed tags |
+| `paired-beat/score.py --field` | stops | ends with an error without the exposed tags |
+| `paired-beat/score.py` | stops | ends with an error without the exposed tags |
+| `shared-layer/checks.py` | stops | ends with an error without the exposed tags |
+| `shared-layer/near.py` | stops | ends with an error without the exposed tags |
+| `shared-layer/recount.py` | stops | ends with an error without the exposed tags |
+| `shared-layer/shared_layer.py` | stops | ends with an error without the exposed tags |
+| `shared_band.py` | stops | ends with an error without the exposed tags |
+| `shared_span.py` | stops | ends with an error without the exposed tags |
 | `coda_1393.py` | same |  |
 | `coda_1393_check.py` | same |  |
 | `coda_1601.py` | same |  |
