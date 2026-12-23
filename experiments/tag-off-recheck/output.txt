@@ -289,3 +289,48 @@ another whale's coda, the wearer silent for five minutes: 9 tags, 7 dates, 35 de
    adds -0.0044 bits per departure, on slid codas -0.0070 (to +0.0138), p 0.4445 -> no decision
 
 Unchanged in every line, cut or not: who-waits, last-minute, who-bends-first (scores), after-tagging (scores), leaving-or-hearing (score).
+
+# added after the review by @sergey-nechaev
+
+$ listener-map/recount.py S06 clall.txt retag.csv   (as it is)
+codas read 2622
+deeper: clicking -2.5 m (z -1.4, 95% within 6); began 1 +0.8 m (z +0.2, 95% within 8); began 5 +0.6 m (z +0.3, 95% within 5); stopped 1 +2.0 m (z +0.6, 95% within 9); stopped 5 -1.6 m (z -0.7, 95% within 6); pause +1.0 m (z +0.8, 95% within 3); faster -4.7 m (z -2.3, 95% within 9); own coda +3.4 m (z +1.2, 95% within 9); other coda +4.0 m (z +1.5, 95% within 9)
+moves more: clicking +0.6 m (z +0.4, 95% within 4); began 1 -1.4 m (z -0.5, 95% within 7); began 5 -0.9 m (z -0.6, 95% within 4); stopped 1 +2.3 m (z +0.9, 95% within 7); stopped 5 +2.9 m (z +1.8, 95% within 6); pause -0.3 m (z -0.3, 95% within 2); faster -0.6 m (z -0.4, 95% within 3); own coda -1.9 m (z -0.9, 95% within 6); other coda -3.9 m (z -2.0, 95% within 8)
+towards the caller: clicking +3.2 m (z +1.5, 95% within 7); began 1 -0.2 m (z -0.0, 95% within 8); began 5 +0.0 m (z +0.0, 95% within 5); stopped 1 -1.6 m (z -0.4, 95% within 9); stopped 5 +0.8 m (z +0.3, 95% within 6); pause +0.7 m (z +0.5, 95% within 3); faster +0.2 m (z +0.1, 95% within 4); own coda -10.5 m (z -1.3, 95% within 27); other coda -3.8 m (z -0.5, 95% within 18)
+largest |z| of 27: 2.32, needed 3.11, p 0.384
+
+$ listener-map/recount.py S06 clall.txt retag.csv   (cut)
+codas read 2622
+deeper: clicking -3.2 m (z -1.6, 95% within 7); began 1 +0.0 m (z +0.0, 95% within 7); began 5 -0.4 m (z -0.2, 95% within 5); stopped 1 +2.1 m (z +0.6, 95% within 9); stopped 5 -1.8 m (z -0.8, 95% within 7); pause +0.9 m (z +0.7, 95% within 3); faster -5.2 m (z -2.6, 95% within 9); own coda +2.9 m (z +1.1, 95% within 8); other coda +4.4 m (z +1.8, 95% within 9)
+moves more: clicking -0.5 m (z -0.3, 95% within 4); began 1 -2.0 m (z -0.8, 95% within 7); began 5 -1.6 m (z -1.1, 95% within 4); stopped 1 +2.3 m (z +0.9, 95% within 7); stopped 5 +2.1 m (z +1.2, 95% within 5); pause -0.3 m (z -0.3, 95% within 2); faster -0.5 m (z -0.3, 95% within 4); own coda -6.0 m (z -2.8, 95% within 10); other coda -12.0 m (z -6.1, 95% within 16)
+towards the caller: clicking +2.9 m (z +1.5, 95% within 7); began 1 -0.4 m (z -0.1, 95% within 7); began 5 -0.2 m (z -0.1, 95% within 5); stopped 1 -1.9 m (z -0.6, 95% within 8); stopped 5 +0.4 m (z +0.2, 95% within 6); pause +0.6 m (z +0.5, 95% within 3); faster +0.3 m (z +0.1, 95% within 4); own coda -11.7 m (z -1.5, 95% within 27); other coda -5.0 m (z -0.7, 95% within 18)
+largest |z| of 27: 6.14, needed 3.10, p 0.002
+
+$ listener-map/recount.py S06 clall.txt retag.csv   (cut and mended)
+codas read 2622
+deeper: clicking -3.3 m (z -1.6, 95% within 7); began 1 +0.0 m (z +0.0, 95% within 7); began 5 -0.4 m (z -0.2, 95% within 5); stopped 1 +2.1 m (z +0.6, 95% within 9); stopped 5 -1.8 m (z -0.7, 95% within 7); pause +0.9 m (z +0.7, 95% within 3); faster -5.3 m (z -2.6, 95% within 9); own coda +2.9 m (z +1.1, 95% within 8); other coda +4.4 m (z +1.8, 95% within 9)
+moves more: clicking -0.5 m (z -0.3, 95% within 4); began 1 -2.0 m (z -0.8, 95% within 7); began 5 -1.5 m (z -1.1, 95% within 4); stopped 1 +2.3 m (z +0.9, 95% within 7); stopped 5 +2.0 m (z +1.2, 95% within 5); pause -0.3 m (z -0.3, 95% within 2); faster -0.5 m (z -0.3, 95% within 4); own coda -6.0 m (z -2.8, 95% within 10); other coda -12.0 m (z -6.1, 95% within 16)
+towards the caller: clicking +3.0 m (z +1.5, 95% within 7); began 1 -0.4 m (z -0.1, 95% within 7); began 5 -0.2 m (z -0.1, 95% within 5); stopped 1 -1.9 m (z -0.6, 95% within 8); stopped 5 +0.4 m (z +0.2, 95% within 6); pause +0.6 m (z +0.5, 95% within 3); faster +0.3 m (z +0.1, 95% within 4); own coda -11.7 m (z -1.5, 95% within 27); other coda -5.0 m (z -0.7, 95% within 18)
+largest |z| of 27: 6.14, needed 3.09, p 0.002
+
+$ tag-off-recheck/one_bout.py S06 clall.txt retag.csv   (cut and mended)
+nothing left out: -12.0 m (z -6.1, 95% within 16); largest |z| of 27: 6.14, needed 3.09, p 0.002
+061c, 7,900 to 8,300 s: -12.2 m (z -6.2, 95% within 16); largest |z| of 27: 6.24, needed 3.06, p 0.002
+061c, 13,700 to 14,000 s: -11.8 m (z -6.1, 95% within 16); largest |z| of 27: 6.07, needed 3.08, p 0.002
+061c, 15,500 to 17,600 s: -8.8 m (z -4.5, 95% within 13); largest |z| of 27: 4.45, needed 3.10, p 0.002
+061c, 18,900 to 19,200 s: -13.3 m (z -6.9, 95% within 17); largest |z| of 27: 6.86, needed 3.09, p 0.002
+091a and 091b, 8,000 to 8,300 s: -12.5 m (z -6.4, 95% within 16); largest |z| of 27: 6.43, needed 3.11, p 0.002
+091a, 30,000 to 30,600 s: -11.7 m (z -6.0, 95% within 16); largest |z| of 27: 6.00, needed 3.10, p 0.002
+forecast without the caller's depth: -3.9 m (z -2.1, 95% within 7); largest |z| of 27: 2.63, needed 3.17, p 0.177
+forecast without 'caller above 10 m': -11.0 m (z -5.9, 95% within 15); largest |z| of 27: 5.89, needed 3.09, p 0.002
+
+$ tag-off-recheck/one_bout.py S06 clall.txt retag.csv   (as it is)
+nothing left out: -3.9 m (z -2.0, 95% within 8); largest |z| of 27: 2.32, needed 3.11, p 0.384
+061c, 7,900 to 8,300 s: -3.6 m (z -1.9, 95% within 7); largest |z| of 27: 2.31, needed 3.10, p 0.387
+061c, 13,700 to 14,000 s: -3.6 m (z -1.9, 95% within 7); largest |z| of 27: 2.31, needed 3.11, p 0.387
+061c, 15,500 to 17,600 s: -3.5 m (z -1.8, 95% within 7); largest |z| of 27: 2.50, needed 3.18, p 0.259
+061c, 18,900 to 19,200 s: -4.7 m (z -2.5, 95% within 8); largest |z| of 27: 2.48, needed 3.10, p 0.279
+091a and 091b, 8,000 to 8,300 s: -4.1 m (z -2.1, 95% within 8); largest |z| of 27: 2.38, needed 3.12, p 0.327
+091a, 30,000 to 30,600 s: -2.6 m (z -1.3, 95% within 6); largest |z| of 27: 2.38, needed 3.12, p 0.327
+forecast without the caller's depth: -2.7 m (z -1.4, 95% within 6); largest |z| of 27: 2.68, needed 3.13, p 0.165
+forecast without 'caller above 10 m': -2.8 m (z -1.5, 95% within 6); largest |z| of 27: 2.33, needed 3.12, p 0.369
