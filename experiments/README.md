@@ -41984,3 +41984,22 @@ python $E/replay_1546.py "$D/S06"   # numpy and scipy, 13 files of S06, SHA-256 
 ```
 
 About five minutes for each line of the loop. Expect 52.3%, 30.4% and 4.9% for the same minutes.
+
+## Tag off recheck
+
+[Plan](tag-off-recheck/plan.md) · [Expected output](tag-off-recheck/output.txt) · Pages: [ending together](../theories/failed/end-together.md#with-corrected-records), [one depth in one dive](../theories/failed/same-depth.md#with-corrected-records), [listener map](../theories/current/listener-map.md), [next move](../theories/current/next-move.md).
+`cut/sitecustomize.py` changes what `scipy.io.loadmat` returns in every Python process that has the folder on `PYTHONPATH`. So any program here that reads S06 can run with it, without `-I` and without a change to the program. `$D` as in the sections of the programs. Python 3.12.16, numpy 2.2.6, scipy 1.18.1.
+
+```sh
+C=experiments/tag-off-recheck/cut
+for p in end-together/end_together end-together/checks same-depth/same_depth same-depth/checks; do
+  python experiments/$p.py "$D/S06"                               # as published
+  PYTHONPATH=$C python experiments/$p.py "$D/S06"                 # cut where the tag came off
+  MEND=1 PYTHONPATH=$C python experiments/$p.py "$D/S06"          # and the sensor faults mended
+done
+MEND=1 PYTHONPATH=$C python experiments/next-move/gap.py next_move "$D/S06" "$D/retag.csv"
+MEND=1 PYTHONPATH=$C python experiments/tag-off-recheck/more_draws.py "$D/S06" "$D/retag.csv"
+MEND=1 PYTHONPATH=$C python experiments/listener-map/gap.py trimmed "$D/S06" "$D/clall.txt" "$D/retag.csv"
+```
+
+Seconds for the first two studies, up to three minutes for the others. Each cut and each repair is reported on stderr. `MEND=only` mends without cutting and gives p .4844 for `same_depth`, as the reviewers of #2032 found.

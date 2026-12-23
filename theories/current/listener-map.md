@@ -1,10 +1,12 @@
 # T-1667 · What can one whale's sounds say about another's next move? All cues at once
 
-**On six Dominica dates, no sound cue of a companion shifted a deep whale's next minute by as much as 10 m in 24 of 27 tests. Whether sound changes when a whale leaves the surface or turns up is still mostly untestable here: it would take 12 to 384 dates like these.**
+**On six Dominica dates, no sound cue of a companion shifted a deep whale's next minute by as much as 10 m in 21 of 27 tests (24 before the records were corrected). Whether sound changes when a whale leaves the surface or turns up is still mostly untestable here: it would take 12 to 384 dates like these.**
 
 The planned verdict was "something is heard" (p = .039, corrected .036). **It did not survive its first check, and we do not claim it.** It came from two rests on one date that our own forecast describes badly.
 
 **Corrected after the score.** An 11 s gap in the record of 091a was read as a surfacing, an error @yesetsissenov found in our [#1577](https://github.com/DenisSergeevitch/whales2human/pull/1577). [gap.py](../../experiments/listener-map/gap.py) holds the last depth and makes the fit take safe steps. No verdict changes. The numbers below are corrected unless marked as planned. The second program was not affected.
+
+*Corrected 2026-12-24 in [#PR](PRURL).* Nine of our 13 depth records run on after the tag had come off the whale and floated up ([#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953) by @boris-timofeenko), and some hold sensor faults ([#1927](https://github.com/DenisSergeevitch/whales2human/pull/1927) by @sergey-nechaev). With both removed 57 departures and 74 turns are left of 65 and 82. The planned verdict still passes (p .031) and still falls when the badly forecast rest and dive are left out (p .26). **Three more bounds are lost:** 21 of 27 cells exclude a shift of 10 m, not 24. The numbers further down are those before this correction, except where both are given ([plan](../../experiments/tag-off-recheck/plan.md), [output](../../experiments/tag-off-recheck/output.txt)).
 
 This moves no progress check.
 
@@ -26,8 +28,10 @@ The forecast already holds the listener's own past movement and clicks. For depa
 | Next minute at depth | Cues with a shift of 10 m either way excluded |
 | --- | ---: |
 | Deeper or shallower | 8 of 9 |
-| Moves more or less | 9 of 9 |
-| Towards the caller's depth | 7 of 9 |
+| Moves more or less | **7 of 9** (was 9) |
+| Towards the caller's depth | **6 of 9** (was 7) |
+
+*Newly open with corrected records:* its own coda and another whale's coda for "moves more", and "stopped clicking, 5 min" for "towards" (+6.4 m, +1.8 to +10.9). One cell of 27 that leaves out zero is what chance gives.
 
 These are individual 95% intervals. With one common limit for all 27 cells, @abarsegov [counts](https://github.com/DenisSergeevitch/whales2human/pull/1667#issuecomment-7964709033) 16 of 27. We did not repeat that count.
 
