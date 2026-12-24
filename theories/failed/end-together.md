@@ -67,4 +67,4 @@ This keeps the common starts and how regular each whale is.
 
 ## What would settle it
 
-The five-minute set is the lead: freeze it and test it on new pairs with pressure. A weak pull needs many more pairs than twelve.
+The five-minute set was the lead. With corrected records it is gone (p .029 to .22). [T-2405](../current/up-together.md) tested it in the Gulf of California: 102 pairs ended 7.7 min apart, 9.2 by chance, p = .0498 against a limit of .05. With other random seeds it is .038 to .058, so this is on the line and no clear repeat. What is needed are new pairs with pressure, with the records cut where a tag came off. A weak pull needs many more pairs than twelve.
