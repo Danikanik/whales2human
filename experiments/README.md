@@ -41998,10 +41998,12 @@ for p in end-together/end_together end-together/checks same-depth/same_depth sam
   MEND=1 PYTHONPATH=$C python experiments/$p.py "$D/S06"          # and the sensor faults mended
 done
 MEND=1 PYTHONPATH=$C python experiments/next-move/gap.py next_move "$D/S06" "$D/retag.csv"
-MEND=1 PYTHONPATH=$C python experiments/tag-off-recheck/more_draws.py "$D/S06" "$D/retag.csv"
+MEND=1 PYTHONPATH=$C python experiments/tag-off-recheck/more_draws.py "$D/S06" "$D/retag.csv"          # a number at the end changes the seed
+NINE=1 MEND=1 PYTHONPATH=$C python experiments/next-move/next_move.py "$D/S06" "$D/retag.csv"           # the planned score: p .0270
+NINE=1 MEND=1 PYTHONPATH=$C python experiments/listener-map/gap.py listener_map "$D/S06" "$D/clall.txt" "$D/retag.csv"   # all 27 cells
 MEND=1 PYTHONPATH=$C python experiments/listener-map/gap.py trimmed "$D/S06" "$D/clall.txt" "$D/retag.csv"
 MEND=1 PYTHONPATH=$C python experiments/listener-map/recount.py "$D/S06" "$D/clall.txt" "$D/retag.csv"   # p .002, .38 without the cut
 MEND=1 PYTHONPATH=$C python experiments/tag-off-recheck/one_bout.py "$D/S06" "$D/clall.txt" "$D/retag.csv"
 ```
 
-Seconds for the first two studies, up to three minutes for the others. Each cut and each repair is reported on stderr. **`NINE=1`** cuts nine more records, whose off times [#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953) took later from T-1632 (@sergey-nechaev). Ending together, one depth and the listener map print the same. In next move 52 departures are left of 53, +.22 bits, p = .001 (.0243 by the frozen program, limit .025), and in its repeat 34 of 35, p = .21. No verdict changes. For 115b and 134a #1953 gives two times. The second is used, since at the first both still rise as fast as a whale. `MEND=only` mends without cutting and gives p .4844 for `same_depth`, as the reviewers of #2032 found.
+Seconds for the first two studies, up to three minutes for the others. Each cut and each repair is reported on stderr. **`NINE=1`** cuts nine more records, whose off times [#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953) took later from T-1632 (@sergey-nechaev). Ending together, one depth and the listener map print the same. In next move 52 departures are left of 53, +.22 bits, p = .001 with the gap repaired, but **the frozen score no longer passes**: .027 by `next_move.py` as planned (limit .025; .025 with sixteen cut), and .024 to .028 with seven seeds of `more_draws.py`. In its repeat 34 of 35 are left, p = .21. The other verdicts stay. For 115b and 134a #1953 gives two times. The second is used, since at the first both still rise as fast as a whale. `MEND=only` mends without cutting and gives p .4844 for `same_depth`, as the reviewers of #2032 found.
