@@ -67,4 +67,4 @@ This keeps the common starts and how regular each whale is.
 
 ## What would settle it
 
-New pairs with pressure, with the records cut where a tag came off. A weak pull needs many more pairs than twelve.
+The five-minute set is the lead: freeze it and test it on new pairs with pressure. A weak pull needs many more pairs than twelve.
