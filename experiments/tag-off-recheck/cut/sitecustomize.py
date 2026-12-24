@@ -10,7 +10,7 @@ With MEND=1 the 33 sensor faults that @sergey-nechaev lists in #1927 (faults.csv
 line, a second wider on each side. MEND=only does that and cuts nothing.
 
 With NINE=1 nine more records are cut, whose off times are in deployments.csv of T-1632 and came to #1953 later. Six of these tags
-came off at the surface, sw16_133b at 135 m, sw16_134a at 80 m and sw16_115b at 25 m.
+came off at the surface, sw16_133b at 135 m, sw16_134a at 80 m and sw16_115b at 25 m (3,220 and 13,510 s: at the earlier times 115b and 134a still rise as fast as a whale).
 """
 import csv
 import os
@@ -23,7 +23,7 @@ OFF = {"sw14_106a": 30625, "sw14_106b": 32120, "sw14_114b": 23360, "sw14_119a": 
        "sw15_091b": 29540, "sw15_097a": 23060, "sw15_100b": 33920, "sw16_133a": 22280}
 if os.environ.get("NINE"):
     OFF |= {"sw14_114a": 27988, "sw15_078c": 36143, "sw15_090a": 36851, "sw15_100a": 20510, "sw16_103a": 22118, "sw16_115a": 16776,
-            "sw16_115b": 2908, "sw16_133b": 16260, "sw16_134a": 13194}
+            "sw16_115b": 3220, "sw16_133b": 16260, "sw16_134a": 13510}   # the second of two times, where #1953 gives two
 try:
     import scipy.io
 except ImportError:

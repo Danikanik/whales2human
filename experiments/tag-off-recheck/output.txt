@@ -382,10 +382,10 @@ another whale's coda while the wearer is silent, without 061c, whose own codas a
 
 $ next-move-again/again.py S06 retag.csv
 a coda in the last minute: 9 tags, 7 dates, 34 departures, cue on in 88 of 3539 moments, 0 departures then
-   adds -0.0179 bits per departure, on slid codas -0.0363 (to +0.0143), p 0.2000 -> not repeated
+   adds -0.0179 bits per departure, on slid codas -0.0353 (to +0.0145), p 0.2120 -> not repeated
    by date: {'sw14_106': -0.063, 'sw14_114': 0.022, 'sw15_085': -0.053, 'sw15_097': 0.051, 'sw15_100': -0.091, 'sw16_103': 0.034, 'sw16_134': 0.039}
 another whale's coda, the wearer silent for five minutes: 9 tags, 7 dates, 34 departures, cue on in 2 of 3279 moments, 0 departures then
-   adds -0.0065 bits per departure, on slid codas -0.0086 (to +0.0174), p 0.4535 -> no decision
+   adds -0.0065 bits per departure, on slid codas -0.0085 (to +0.0173), p 0.4395 -> no decision
    by date: {'sw14_106': -0.016, 'sw14_114': 0.002, 'sw15_085': -0.018, 'sw15_097': 0.008, 'sw15_100': -0.022, 'sw16_103': 0.006, 'sw16_134': 0.005}
 
 $ tag-off-recheck/more_draws.py S06 retag.csv
