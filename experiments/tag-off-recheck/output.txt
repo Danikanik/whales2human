@@ -401,3 +401,10 @@ largest |z| of 27: 6.30, needed 3.07, p 0.002
 $ tag-off-recheck/one_bout.py S06 clall.txt retag.csv
 nothing left out: -11.9 m (z -6.3, 95% within 16); largest |z| of 27: 6.30, needed 3.07, p 0.002
 061c, 7,900 to 8,300 s: -12.2 m (z -6.4, 95% within 16); largest |z| of 27: 6.40, needed 3.07, p 0.002
+061c, 13,700 to 14,000 s: -11.8 m (z -6.2, 95% within 16); largest |z| of 27: 6.23, needed 3.06, p 0.002
+061c, 15,500 to 17,600 s: -8.7 m (z -4.6, 95% within 12); largest |z| of 27: 4.59, needed 3.05, p 0.002
+061c, 18,900 to 19,200 s: -13.3 m (z -7.0, 95% within 17); largest |z| of 27: 7.03, needed 3.07, p 0.002
+091a and 091b, 8,000 to 8,300 s: -12.5 m (z -6.6, 95% within 16); largest |z| of 27: 6.60, needed 3.05, p 0.002
+091a, 30,000 to 30,600 s: -11.7 m (z -6.2, 95% within 15); largest |z| of 27: 6.16, needed 3.08, p 0.002
+forecast without the caller's depth: -3.9 m (z -2.2, 95% within 7); largest |z| of 27: 2.62, needed 3.02, p 0.200
+forecast without 'caller above 10 m': -11.0 m (z -6.0, 95% within 15); largest |z| of 27: 6.05, needed 3.09, p 0.002
