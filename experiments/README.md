@@ -42004,4 +42004,4 @@ MEND=1 PYTHONPATH=$C python experiments/listener-map/recount.py "$D/S06" "$D/cla
 MEND=1 PYTHONPATH=$C python experiments/tag-off-recheck/one_bout.py "$D/S06" "$D/clall.txt" "$D/retag.csv"
 ```
 
-Seconds for the first two studies, up to three minutes for the others. Each cut and each repair is reported on stderr. `MEND=only` mends without cutting and gives p .4844 for `same_depth`, as the reviewers of #2032 found.
+Seconds for the first two studies, up to three minutes for the others. Each cut and each repair is reported on stderr. **`NINE=1`** cuts nine more records, whose off times [#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953) took later from T-1632 (@sergey-nechaev). Ending together, one depth and the listener map print the same. In next move 52 departures are left of 53, +.22 bits, p = .001 (.0243 by the frozen program, limit .025), and in its repeat 34 of 35, p = .20. No verdict changes. `MEND=only` mends without cutting and gives p .4844 for `same_depth`, as the reviewers of #2032 found.
