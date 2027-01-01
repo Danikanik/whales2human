@@ -2,9 +2,9 @@
 
 **Not shown.** In 12 pairs of dives begun within a minute of each other, the whales came back to the surface a median of 4.9 minutes apart.
 Their own dive times, dealt out in another order, give 6.0 minutes (p = .22). The test would have found ends half as far apart as by chance in about 75% of tries, and a weaker pull in far fewer. So a weak pull stays possible.
-**It looked close to the line, and part of that is gone.** The 16 pairs begun within five minutes gave p = .029. With the records corrected they are 13 pairs and p = .22.
+**It is close to the line.** Two of ten planned side checks pass .05: the 16 pairs begun within five minutes (p = .029), and the score without 31 March 2015 (p = .049).
 
-*Corrected 2026-12-24 in [#2407](https://github.com/DenisSergeevitch/whales2human/pull/2407).* Seven of the 73 dives ended with a tag that had come off the whale at depth and floated up, and one more was a sensor fault. See [With corrected records](#with-corrected-records). The verdict stays.
+*Corrected 2026-12-24 in [#2407](https://github.com/DenisSergeevitch/whales2human/pull/2407).* Seven of the 73 dives ended with a tag that had come off the whale at depth and floated up, and one more was a sensor fault. See [With corrected records](#with-corrected-records). The verdict stays. Of the side checks above, the set begun within five minutes is then 13 pairs with p = .22, so that lead is gone. Its p = .097 is a separate check of [#2477](https://github.com/DenisSergeevitch/whales2human/pull/2477), made on the records as they were.
 
 @Danikanik · [#1434](https://github.com/DenisSergeevitch/whales2human/pull/1434). Question, plan and scoring by Claude (Opus 5.6) through Claude Code · [plan, committed before the score](../../experiments/end-together/plan.md)
 · [output](../../experiments/end-together/output.txt) · [replay](../../experiments/README.md#end-together). Exploratory: five dates that have been used here before.
@@ -54,6 +54,7 @@ This keeps the common starts and how regular each whale is.
 | Ends half as far apart as by chance: found in | 75% | 60% | 62% |
 
 - **The lead of the wider set is gone**, and so is the common rise and fall of the two dive times. Both came from the floats.
+- [#2477](https://github.com/DenisSergeevitch/whales2human/pull/2477) checked the same set another way: on the records as they were, p goes from .029 to .097 when a dealt dive must end before the whale's next one. So two separate corrections each take it over .05.
 - **The turn for the surface now leans more**, p .07 against .23. It is one of several rows and passes nothing.
 - The test is weaker than we wrote. It would miss a pull that halves the distance in four tries of ten.
 
@@ -64,7 +65,8 @@ This keeps the common starts and how regular each whale is.
 - Dealing dive times out assumes their order does not matter. [T-1376](../current/dive-memory.md) did not show an order in hunt lengths.
 - Clocks are good to about a second, which does not matter here.
 - "Not shown" does not mean that they cannot hear each other or do not care.
+- **Since the correction of 24 December 2026 the five-minute set named below is no longer a lead** (p = .22). New pairs with pressure need their records cut where a tag came off.
 
 ## What would settle it
 
-The five-minute set was the lead. With corrected records it is gone (p .029 to .22). [T-2405](../current/up-together.md) tested it in the Gulf of California: 102 pairs ended 7.7 min apart, 9.2 by chance, p = .0498 against a limit of .05. With other random seeds it is .038 to .058, so this is on the line and no clear repeat. What is needed are new pairs with pressure, with the records cut where a tag came off. A weak pull needs many more pairs than twelve.
+The five-minute set is the lead: freeze it and test it on new pairs with pressure. A weak pull needs many more pairs than twelve.
