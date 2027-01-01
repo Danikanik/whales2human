@@ -482,3 +482,66 @@ next minute: towards the caller's depth
    its own coda, 1 min           -9.6 m ( -26.4 to   +7.2)  z -1.12  p 0.265  open
    another whale's coda, 1 min   +0.2 m ( -27.5 to  +27.9)  z +0.02  p 0.987  open
 largest of 45: began to click, 5 min / leaves the surface, |z| 3.68, needed 3.45, p of the whole map 0.0310 -> something is heard
+
+=== after the recount by @YevgeniyMovsesov of 1 January 2027 ===
+
+$ next-move/events.py S06   (departures and turns counted once per whale and time)
+as merged: leave different events 61 {'sw14_119a': 8, 'sw14_119b': 7, 'sw15_061b': 5, 'sw15_061c': 5, 'sw15_078a': 3, 'sw15_078b': 1, 'sw15_078c': 1, 'sw15_090a': 5, 'sw15_090b': 5, 'sw15_091a': 8, 'sw15_091b': 6, 'sw16_133a': 6, 'sw16_133b': 1}
+as merged: turn different events 76 {'sw14_119a': 9, 'sw14_119b': 8, 'sw15_061b': 6, 'sw15_061c': 6, 'sw15_078a': 3, 'sw15_078b': 2, 'sw15_078c': 2, 'sw15_090a': 7, 'sw15_090b': 7, 'sw15_091a': 9, 'sw15_091b': 7, 'sw16_133a': 7, 'sw16_133b': 3}
+sixteen cut and mended: leave different events 54 {'sw14_119a': 7, 'sw14_119b': 6, 'sw15_061b': 4, 'sw15_061c': 5, 'sw15_078a': 3, 'sw15_078b': 1, 'sw15_078c': 1, 'sw15_090a': 5, 'sw15_090b': 4, 'sw15_091a': 7, 'sw15_091b': 5, 'sw16_133a': 5, 'sw16_133b': 1}
+sixteen cut and mended: turn different events 68 {'sw14_119a': 8, 'sw14_119b': 7, 'sw15_061b': 5, 'sw15_061c': 6, 'sw15_078a': 3, 'sw15_078b': 2, 'sw15_078c': 2, 'sw15_090a': 6, 'sw15_090b': 6, 'sw15_091a': 8, 'sw15_091b': 6, 'sw16_133a': 6, 'sw16_133b': 3}
+twenty-five cut and mended: leave different events 53 {'sw14_119a': 7, 'sw14_119b': 6, 'sw15_061b': 4, 'sw15_061c': 5, 'sw15_078a': 3, 'sw15_078b': 1, 'sw15_078c': 1, 'sw15_090a': 5, 'sw15_090b': 4, 'sw15_091a': 7, 'sw15_091b': 5, 'sw16_133a': 4, 'sw16_133b': 1}
+twenty-five cut and mended: turn different events 67 {'sw14_119a': 8, 'sw14_119b': 7, 'sw15_061b': 5, 'sw15_061c': 6, 'sw15_078a': 3, 'sw15_078b': 2, 'sw15_078c': 2, 'sw15_090a': 6, 'sw15_090b': 6, 'sw15_091a': 8, 'sw15_091b': 6, 'sw16_133a': 5, 'sw16_133b': 3}
+
+$ tag-off-recheck/direction.py S06 retag.csv 9999   (as it is)
+61 departures, gain +0.2115 bits per event, 9999 draws each (limit .025)
+   most departures expected in one rest, sw15_091a from 7065 s: 17.1 expected without codas, 1 came
+   the rest after the gap, sw15_091a from 7065 s: 17.1 expected without codas, 1 came
+   codas slid later       by chance -0.0083, p 0.0036 (0.0024 to 0.0048)
+   codas slid earlier     by chance +0.0196, p 0.0538 (0.0494 to 0.0582)
+   codas slid either way  by chance +0.0030, p 0.0233 (0.0203 to 0.0263)
+
+$ tag-off-recheck/direction.py S06 retag.csv 9999   (sixteen cut and mended)
+54 departures, gain +0.2265 bits per event, 9999 draws each (limit .025)
+   most departures expected in one rest, sw15_091a from 7065 s: 16.9 expected without codas, 1 came
+   the rest after the gap, sw15_091a from 7065 s: 16.9 expected without codas, 1 came
+   codas slid later       by chance -0.0085, p 0.0045 (0.0032 to 0.0058)
+   codas slid earlier     by chance +0.0157, p 0.0547 (0.0502 to 0.0592)
+   codas slid either way  by chance +0.0021, p 0.0273 (0.0241 to 0.0305)
+
+$ tag-off-recheck/direction.py S06 retag.csv 9999   (NINE=1: twenty-five cut and mended)
+53 departures, gain +0.2277 bits per event, 9999 draws each (limit .025)
+   most departures expected in one rest, sw15_091a from 7065 s: 16.8 expected without codas, 1 came
+   the rest after the gap, sw15_091a from 7065 s: 16.8 expected without codas, 1 came
+   codas slid later       by chance -0.0087, p 0.0045 (0.0032 to 0.0058)
+   codas slid earlier     by chance +0.0151, p 0.0554 (0.0509 to 0.0599)
+   codas slid either way  by chance +0.0018, p 0.0284 (0.0251 to 0.0317)
+
+$ tag-off-recheck/direction.py S06 retag.csv 9999 gap   (as it is)
+61 departures, gain +0.1895 bits per event, 9999 draws each (limit .025)
+   most departures expected in one rest, sw15_061b from 14050 s: 3.8 expected without codas, 0 came
+   the rest after the gap, sw15_091a from 7065 s: 1.0 expected without codas, 1 came
+   codas slid later       by chance -0.0067, p 0.0001 (0.0000 to 0.0003)
+   codas slid earlier     by chance +0.0249, p 0.0001 (0.0000 to 0.0003)
+   codas slid either way  by chance +0.0016, p 0.0001 (0.0000 to 0.0003)
+
+$ tag-off-recheck/direction.py S06 retag.csv 9999 gap   (NINE=1: twenty-five cut and mended)
+53 departures, gain +0.2162 bits per event, 9999 draws each (limit .025)
+   most departures expected in one rest, sw15_061b from 14050 s: 3.7 expected without codas, 0 came
+   the rest after the gap, sw15_091a from 7065 s: 1.0 expected without codas, 1 came
+   codas slid later       by chance -0.0067, p 0.0001 (0.0000 to 0.0003)
+   codas slid earlier     by chance +0.0241, p 0.0001 (0.0000 to 0.0003)
+   codas slid either way  by chance +0.0020, p 0.0001 (0.0000 to 0.0003)
+
+$ tag-off-recheck/more_draws.py S06 retag.csv SEED   (NINE=1, cut and mended, 9,999 draws, ten more seeds; 'events' counts one companion of sw15_078a)
+seed 8: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0001, p 0.0246 (limit .025)
+seed 9: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0002, p 0.0248 (limit .025)
+seed 10: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0016, p 0.0265 (limit .025)
+seed 12: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas -0.0014, p 0.0257 (limit .025)
+seed 13: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0005, p 0.0255 (limit .025)
+seed 18: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0004, p 0.0249 (limit .025)
+seed 19: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0010, p 0.0272 (limit .025)
+seed 20: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas -0.0003, p 0.0279 (limit .025)
+seed 22: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0003, p 0.0234 (limit .025)
+seed 23: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas -0.0002, p 0.0257 (limit .025)
+all eighteen seeds (seven above, ten here, direction.py either way): p .0258 (95% .0251 to .0266)
