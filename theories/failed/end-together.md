@@ -65,8 +65,9 @@ This keeps the common starts and how regular each whale is.
 - Dealing dive times out assumes their order does not matter. [T-1376](../current/dive-memory.md) did not show an order in hunt lengths.
 - Clocks are good to about a second, which does not matter here.
 - "Not shown" does not mean that they cannot hear each other or do not care.
-- **Since the correction of 24 December 2026 the five-minute set named below is no longer a lead** (p = .22). New pairs with pressure need their records cut where a tag came off.
 
 ## What would settle it
+**New pairs with pressure, many more than twelve, their records cut where a tag came off, and dealt dives that end before the whale's next one.** No set on this page is a lead to freeze. The dives begun within five minutes were one until 24 December 2026: with corrected records they went from p = .029 to .22 ([above](#with-corrected-records)), and the separate check of [#2477](https://github.com/DenisSergeevitch/whales2human/pull/2477) on the records as they were gives .097. T-2405 froze this set and tested it on other whales. That result stands.
+### The advice before the correction, withdrawn
 
 The five-minute set is the lead: freeze it and test it on new pairs with pressure. A weak pull needs many more pairs than twelve.
